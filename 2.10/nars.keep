@@ -13,6 +13,11 @@ nifi-jetty-nar
 nifi-provenance-repository-nar
 nifi-server-nar
 
+# --- clustering ---------------------------------------------------------------
+# Kubernetes leader election and the ConfigMap state provider. A clustered node
+# can't start without a leader election implementation.
+nifi-framework-kubernetes-nar
+
 # --- standard processors and their dependencies -------------------------------
 nifi-standard-nar
 nifi-standard-shared-nar

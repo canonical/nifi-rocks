@@ -29,7 +29,11 @@ command:
     exec: "ls -1 /opt/nifi/lib/*.nar | wc -l"
     exit-status: 0
     stdout:
-      - "23"
+      - "24"
+
+  kubernetes-clustering-nar:
+    exec: "ls /opt/nifi/lib/nifi-framework-kubernetes-nar-*.nar"
+    exit-status: 0
 
   bootstrap-libs-present:
     exec: "ls -1 /opt/nifi/lib/bootstrap/*.jar | wc -l"
